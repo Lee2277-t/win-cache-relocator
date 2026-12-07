@@ -228,4 +228,4 @@ CI 在 GitHub Actions 的 `windows-latest` 上跑同一套（`.github/workflows/
 
 ## 许可
 
-[AGPL-3.0-only](LICENSE)。
+[MIT](LICENSE)。
