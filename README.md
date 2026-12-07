@@ -1,5 +1,7 @@
 # win-cache-relocator
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Latest release](https://img.shields.io/github/v/release/Lee2277-t/win-cache-relocator?display_name=tag)](https://github.com/Lee2277-t/win-cache-relocator/releases)
+
 把 C 盘上**会一直长回来**的缓存搬到其他盘，原路径留一个重定向点。
 程序照常访问原来的路径，字节落在别的盘，新产生的数据也不再回 C 盘。
 
