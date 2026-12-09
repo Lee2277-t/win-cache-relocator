@@ -11,7 +11,7 @@ jobs:
     name: 自测（Windows）
     runs-on: windows-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - name: 语法检查
         shell: pwsh
